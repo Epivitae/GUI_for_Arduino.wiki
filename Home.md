@@ -1,6 +1,7 @@
 Welcome to the GUI_for_Arduino wiki!
 
 The main control pannel of Stimili V4.0
+
 ![image](https://user-images.githubusercontent.com/35030452/236403071-db585a1a-d11d-4634-a078-7d84c33c21ba.png)
 
 Mode 1
